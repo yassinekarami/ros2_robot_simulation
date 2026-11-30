@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="robot">
+
+    <xacro:include filename="common_properties.urdf.xacro"/>
+
+
+
+
+    <xacro:include filename="base.urdf.xacro"/>
+    <!-- <xacro:include filename="forearm.urdf.xacro"/> -->
+    <!-- <xacro:include filename="hand.urdf.xacro" /> -->
+
+        
+   
+    <!-- <joint name="base_arm_to_forearm" type="revolute">
+        <parent link="arm_base_link"/>
+        <child link="forearm_link"/>
+        <origin xyz="0 0 ${arm_z}" rpy="0 0 0"/>
+        <limit lower="0" upper="${pi/2}" effort="100" velocity="100"/>
+    </joint>
+
+    <joint name="forearm_to_hand" type="revolute">
+        <parent link="forearm_link"/>
+        <child link="hand_link"/>
+        <origin xyz="0 0 ${forearm_length}" rpy="0 0 0"/>
+        <limit lower="0" upper="${pi/2}" effort="100" velocity="100"/>
+    </joint> -->
+
+    
+</robot>    
